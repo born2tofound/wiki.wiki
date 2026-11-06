@@ -1,0 +1,1 @@
+**BornToBeFound** — projet annuel ESGI 2026, données de démonstration fictives, licence non déclarée dans les dépôts · [org born2tofound](https://github.com/born2tofound) · dernière mise à jour 2026-11-06
